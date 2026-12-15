@@ -1,0 +1,23 @@
+{
+  "presets": [
+    ["@babel/env", {
+      "targets" : {
+        "node": "current"
+      }
+    }]
+  ],
+  "plugins": [
+    [
+      "module-resolver",
+      {
+        "alias": {
+          "@middlewares": "./src/modules/shared/middlewares",
+          "@rules": "./src/modules/shared/rules/common.rules.js",
+          "@services": "./src/modules/shared/services",
+          "@environment": "./env.js",
+          "@workers": "./src/workers"
+        }
+      }
+    ]
+  ]
+}

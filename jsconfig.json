@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@middlewares/*": ["src/modules/shared/middlewares/*"],
+      "@rules": ["src/modules/shared/rules/common.rules.js"],
+      "@services/*": ["src/modules/shared/services/*"],
+      "@workers/*": ["src/workers/*"],
+      "@environment": ["env.js"],
+    }
+  },
+  "include": ["src", "env.js"]
+}
